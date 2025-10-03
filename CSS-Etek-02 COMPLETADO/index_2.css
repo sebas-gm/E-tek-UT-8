@@ -1,0 +1,38 @@
+/*Complete el siguiente diseño */
+h1{
+    border-bottom: 2px solid blue;
+    font-family: sans-serif;
+}
+
+h2{
+    border: solid gray 2px;
+    background-color: white;
+    padding: 5px 10px 5px 10px;
+    font-family: arial;
+}
+
+.datos-libro{
+    border-bottom: dotted 4px red;
+    border-top: dotted 4px red;
+    padding-left: 10px;
+    background-color: #FAF0F0;
+    font-family: sans-serif;
+}
+
+.contenido-libro{
+    border-bottom: dashed 2px lightgreen;
+    border-top: dashed 2px lightgreen;
+    padding-left: 10px;
+    background-color: #FAF0F0;
+    font-family: sans-serif;
+}
+
+ul.datos-libro{
+    list-style-type: square;
+}
+
+ul.contenido-libro{
+    list-style-type: circle;
+}
+
+/*No pillé el color del recuadro de los capitulos :c*/
